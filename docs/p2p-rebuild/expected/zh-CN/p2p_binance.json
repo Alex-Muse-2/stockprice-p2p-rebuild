@@ -1,0 +1,97 @@
+{
+ "title": "Binance P2P 汇总：Binance 与 MEXC P2P 各法币对比 | StockPrice",
+ "description": "Binance P2P 与 MEXC P2P 在 2 种法币上的对比：每个市场的 USDT 最优买入价和卖出价、商家广告数量与可成交数量。",
+ "canonical": "{ORIGIN}/zh-CN/p2p/binance",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/binance",
+  "x-default": "{ORIGIN}/p2p/binance",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/binance"
+ },
+ "ogTitle": "Binance P2P 汇总：Binance 与 MEXC P2P 各法币对比 | StockPrice",
+ "ogDescription": "Binance P2P 与 MEXC P2P 在 2 种法币上的对比：每个市场的 USDT 最优买入价和卖出价、商家广告数量与可成交数量。",
+ "ogUrl": "{ORIGIN}/zh-CN/p2p/binance",
+ "h1": [
+  "Binance P2P 汇总"
+ ],
+ "h2": [
+  "关于 Binance P2P",
+  "MEXC P2P 市场",
+  "其他交易所"
+ ],
+ "links": [
+  "/zh-CN",
+  "/zh-CN/p2p",
+  "/zh-CN/p2p/binance/cad",
+  "/zh-CN/p2p/binance/eur",
+  "/zh-CN/p2p/mexc/cad",
+  "/zh-CN/p2p/mexc/eur",
+  "/zh-CN/p2p/mexc/ngn",
+  "/zh-CN/p2p/okx",
+  "/zh-CN/p2p/bitget",
+  "/zh-CN/p2p/toobit"
+ ],
+ "text": "首页 P2P 汇总 Binance P2P 汇总 Binance P2P 汇总 Binance P2P 市场与 MEXC P2P 在 2 种法币上的对比。点开某个法币，可并排查看两边的订单簿。 法币 Binance 最低买入价 MEXC 最低买入价 Binance 最高卖出价 MEXC 最高卖出价 Binance 广告数 MEXC 广告数 快照结果 Binance CAD P2P 加拿大元 1.3950 CAD 1.3990 CAD 1.3990 CAD 1.3950 CAD 11 8 查看两边订单簿 Binance EUR P2P 欧元 0.86130 EUR 0.86120 EUR 0.85880 EUR 0.85900 EUR 5 5 大体相当 关于 Binance P2P Binance 在 CoinMarketCap 交易所排名中位列第 1，设有 P2P 市场，用户可以直接与广告方用本地货币买卖加密货币。本页跟踪 Binance 与 MEXC 都支持的 2 个法币市场，交易资产为 USDT。 MEXC P2P 市场 MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P 其他交易所 OKX P2P 汇总 Bitget P2P 汇总 Toobit P2P 汇总 P2P 数据为某一时刻的快照，仅供参考，不构成投资建议。价格和可成交数量随时变化，交易前请在交易所核实。数字资产交易有风险。",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/zh-CN/p2p/binance",
+     "url": "{ORIGIN}/zh-CN/p2p/binance",
+     "name": "Binance P2P 汇总",
+     "description": "Binance P2P 市场与 MEXC P2P 在 2 种法币上的对比。点开某个法币，可并排查看两边的订单簿。",
+     "inLanguage": "zh-CN",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/zh-CN/p2p/binance#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "首页",
+       "item": "{ORIGIN}/zh-CN"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P 汇总",
+       "item": "{ORIGIN}/zh-CN/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Binance P2P 汇总",
+       "item": "{ORIGIN}/zh-CN/p2p/binance"
+      }
+     ],
+     "@id": "{ORIGIN}/zh-CN/p2p/binance#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 2,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Binance CAD P2P",
+       "url": "{ORIGIN}/zh-CN/p2p/binance/cad"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Binance EUR P2P",
+       "url": "{ORIGIN}/zh-CN/p2p/binance/eur"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

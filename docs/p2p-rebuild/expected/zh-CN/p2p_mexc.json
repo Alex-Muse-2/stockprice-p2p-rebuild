@@ -1,0 +1,101 @@
+{
+ "title": "MEXC P2P 汇总：各法币 USDT 商家广告 | StockPrice",
+ "description": "MEXC P2P 3 种法币的订单簿：买入和卖出 USDT 的商家广告，含价格、限额与支付方式。",
+ "canonical": "{ORIGIN}/zh-CN/p2p/mexc",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/mexc",
+  "x-default": "{ORIGIN}/p2p/mexc",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/mexc"
+ },
+ "ogTitle": "MEXC P2P 汇总：各法币 USDT 商家广告 | StockPrice",
+ "ogDescription": "MEXC P2P 3 种法币的订单簿：买入和卖出 USDT 的商家广告，含价格、限额与支付方式。",
+ "ogUrl": "{ORIGIN}/zh-CN/p2p/mexc",
+ "h1": [
+  "MEXC P2P 汇总"
+ ],
+ "h2": [
+  "MEXC P2P 市场",
+  "其他交易所"
+ ],
+ "links": [
+  "/zh-CN",
+  "/zh-CN/p2p",
+  "/zh-CN/p2p/mexc/cad",
+  "/zh-CN/p2p/mexc/eur",
+  "/zh-CN/p2p/mexc/ngn",
+  "/zh-CN/p2p/binance",
+  "/zh-CN/p2p/okx",
+  "/zh-CN/p2p/bitget",
+  "/zh-CN/p2p/toobit"
+ ],
+ "text": "首页 P2P 汇总 MEXC P2P 汇总 MEXC P2P 汇总 MEXC P2P 3 种法币的订单簿：买入和卖出 USDT 的商家广告，含价格、限额与支付方式。 MEXC P2P 市场 MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P 其他交易所 Binance P2P 汇总 OKX P2P 汇总 Bitget P2P 汇总 Toobit P2P 汇总 P2P 数据为某一时刻的快照，仅供参考，不构成投资建议。价格和可成交数量随时变化，交易前请在交易所核实。数字资产交易有风险。",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/zh-CN/p2p/mexc",
+     "url": "{ORIGIN}/zh-CN/p2p/mexc",
+     "name": "MEXC P2P 汇总",
+     "description": "MEXC P2P 3 种法币的订单簿：买入和卖出 USDT 的商家广告，含价格、限额与支付方式。",
+     "inLanguage": "zh-CN",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/zh-CN/p2p/mexc#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "首页",
+       "item": "{ORIGIN}/zh-CN"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P 汇总",
+       "item": "{ORIGIN}/zh-CN/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "MEXC P2P 汇总",
+       "item": "{ORIGIN}/zh-CN/p2p/mexc"
+      }
+     ],
+     "@id": "{ORIGIN}/zh-CN/p2p/mexc#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 3,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "MEXC CAD P2P",
+       "url": "{ORIGIN}/zh-CN/p2p/mexc/cad"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "MEXC EUR P2P",
+       "url": "{ORIGIN}/zh-CN/p2p/mexc/eur"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "MEXC NGN P2P",
+       "url": "{ORIGIN}/zh-CN/p2p/mexc/ngn"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

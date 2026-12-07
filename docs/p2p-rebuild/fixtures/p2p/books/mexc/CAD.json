@@ -1,0 +1,113 @@
+{
+ "exchange": "mexc",
+ "fiat": "CAD",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:40:05Z",
+ "sourceUrl": "https://www.mexc.com/buy-crypto/p2p",
+ "buyTotal": 37,
+ "buy": [
+  {
+   "merchant": "NorthPay",
+   "price": 1.402,
+   "available": 3000,
+   "min": 100,
+   "max": 1000,
+   "payments": [
+    "Interac e-Transfer"
+   ],
+   "orders": 845,
+   "completionRate": 0.975
+  },
+  {
+   "merchant": "MapleTrader",
+   "price": 1.399,
+   "available": 1200.5,
+   "min": 50,
+   "max": 3000,
+   "payments": [
+    "Interac e-Transfer",
+    "Wise"
+   ],
+   "orders": 2310,
+   "completionRate": 0.991,
+   "verified": true
+  },
+  {
+   "merchant": "CheapUSDT",
+   "price": 1.25,
+   "available": 15,
+   "min": 10,
+   "max": 20,
+   "payments": [
+    "Interac e-Transfer"
+   ],
+   "orders": 3,
+   "completionRate": 0.5
+  },
+  {
+   "merchant": "CADesk",
+   "price": 1.4055,
+   "available": 800,
+   "min": 20,
+   "max": 5000,
+   "payments": [
+    "Interac e-Transfer",
+    "Bank Transfer",
+    "Wise",
+    "Revolut",
+    "PayPal"
+   ]
+  },
+  {
+   "merchant": "",
+   "price": 1.41,
+   "available": 450.25,
+   "min": 500,
+   "max": 600,
+   "payments": [
+    "Bank Transfer"
+   ],
+   "orders": 12,
+   "completionRate": 1
+  }
+ ],
+ "sell": [
+  {
+   "merchant": "MapleTrader",
+   "price": 1.395,
+   "available": 2500,
+   "min": 100,
+   "max": 4000,
+   "payments": [
+    "Interac e-Transfer"
+   ],
+   "orders": 2310,
+   "completionRate": 0.991,
+   "verified": true
+  },
+  {
+   "merchant": "LoonieBuyer",
+   "price": 1.39,
+   "available": 600,
+   "min": 50,
+   "max": 800,
+   "payments": [
+    "Wise",
+    "Interac e-Transfer"
+   ],
+   "orders": 400,
+   "completionRate": 0.96
+  },
+  {
+   "merchant": "TooGood",
+   "price": 1.53,
+   "available": 30,
+   "min": 10,
+   "max": 40,
+   "payments": [
+    "PayPal"
+   ]
+  }
+ ]
+}

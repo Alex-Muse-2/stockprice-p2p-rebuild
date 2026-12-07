@@ -1,0 +1,104 @@
+{
+ "title": "P2P 汇总：各交易所 P2P 商家广告与 MEXC 对比 | StockPrice",
+ "description": "并排对比 P2P 订单簿：4 家加密货币交易所的 USDT 商家广告与 MEXC P2P 在 3 种法币上的对比，含价格、可成交数量、限额与支付方式。",
+ "canonical": "{ORIGIN}/zh-CN/p2p",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p",
+  "x-default": "{ORIGIN}/p2p",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p"
+ },
+ "ogTitle": "P2P 汇总：各交易所 P2P 商家广告与 MEXC 对比 | StockPrice",
+ "ogDescription": "并排对比 P2P 订单簿：4 家加密货币交易所的 USDT 商家广告与 MEXC P2P 在 3 种法币上的对比，含价格、可成交数量、限额与支付方式。",
+ "ogUrl": "{ORIGIN}/zh-CN/p2p",
+ "h1": [
+  "P2P 汇总：各交易所 P2P 市场与 MEXC 对比"
+ ],
+ "h2": [
+  "有 P2P 市场的交易所",
+  "MEXC P2P 各法币市场",
+  "其他交易所"
+ ],
+ "links": [
+  "/zh-CN",
+  "/zh-CN/p2p/binance",
+  "/zh-CN/p2p/okx",
+  "/zh-CN/p2p/bitget",
+  "/zh-CN/p2p/toobit",
+  "/zh-CN/p2p/mexc/cad",
+  "/zh-CN/p2p/mexc/eur",
+  "/zh-CN/p2p/mexc/ngn",
+  "/zh-CN/p2p/coinbase-exchange",
+  "/zh-CN/p2p/gate",
+  "/zh-CN/p2p/deepcoin"
+ ],
+ "text": "首页 P2P 汇总 P2P 汇总：各交易所 P2P 市场与 MEXC 对比 主要交易所 P2P 市场的 USDT 商家广告，与 MEXC P2P 同一法币的广告并排展示。覆盖 4 家交易所、3 种法币。 有 P2P 市场的交易所 选择一家交易所，查看它各法币市场与 MEXC 的对比。 Binance P2P 汇总 排名第 1 · 2 个法币市场 OKX P2P 汇总 排名第 3 · 2 个法币市场 Bitget P2P 汇总 排名第 6 · 1 个法币市场 Toobit P2P 汇总 排名第 14 · 1 个法币市场 MEXC P2P 各法币市场 MEXC P2P 每种支持法币的订单簿。 MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P 其他交易所 这些交易所没有 P2P 市场，或其 P2P 市场尚未采集。 Coinbase Exchange P2P 汇总 Gate P2P 汇总 DeepCoin P2P 汇总 P2P 数据为某一时刻的快照，仅供参考，不构成投资建议。价格和可成交数量随时变化，交易前请在交易所核实。数字资产交易有风险。",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/zh-CN/p2p",
+     "url": "{ORIGIN}/zh-CN/p2p",
+     "name": "P2P 汇总：各交易所 P2P 市场与 MEXC 对比",
+     "description": "并排对比 P2P 订单簿：4 家加密货币交易所的 USDT 商家广告与 MEXC P2P 在 3 种法币上的对比，含价格、可成交数量、限额与支付方式。",
+     "inLanguage": "zh-CN",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/zh-CN/p2p#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "首页",
+       "item": "{ORIGIN}/zh-CN"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P 汇总",
+       "item": "{ORIGIN}/zh-CN/p2p"
+      }
+     ],
+     "@id": "{ORIGIN}/zh-CN/p2p#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 4,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Binance P2P 汇总",
+       "url": "{ORIGIN}/zh-CN/p2p/binance"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "OKX P2P 汇总",
+       "url": "{ORIGIN}/zh-CN/p2p/okx"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bitget P2P 汇总",
+       "url": "{ORIGIN}/zh-CN/p2p/bitget"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Toobit P2P 汇总",
+       "url": "{ORIGIN}/zh-CN/p2p/toobit"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

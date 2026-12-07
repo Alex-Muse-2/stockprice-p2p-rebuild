@@ -1,0 +1,75 @@
+{
+ "exchange": "bitget",
+ "fiat": "EUR",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:44:20Z",
+ "sourceUrl": "https://www.bitget.com/p2p-trade",
+ "buyTotal": 3,
+ "sellTotal": 2,
+ "buy": [
+  {
+   "merchant": "BG_Alpha",
+   "price": 0.863,
+   "available": 900,
+   "min": 20,
+   "max": 2000,
+   "payments": [
+    "SEPA"
+   ],
+   "orders": 3000,
+   "completionRate": 0.985
+  },
+  {
+   "merchant": "BG_Beta",
+   "price": 0.8645,
+   "available": 1100,
+   "min": 20,
+   "max": 1500,
+   "payments": [
+    "Revolut",
+    "SEPA"
+   ],
+   "orders": 1200,
+   "completionRate": 0.97
+  },
+  {
+   "merchant": "BG_Gamma",
+   "price": 0.866,
+   "available": 300,
+   "min": 10,
+   "max": 200,
+   "payments": [
+    "Wise"
+   ],
+   "orders": 50,
+   "completionRate": 0.9
+  }
+ ],
+ "sell": [
+  {
+   "merchant": "BG_Alpha",
+   "price": 0.858,
+   "available": 1000,
+   "min": 20,
+   "max": 2000,
+   "payments": [
+    "SEPA"
+   ],
+   "orders": 3000,
+   "completionRate": 0.985
+  },
+  {
+   "merchant": "BG_Delta",
+   "price": 0.856,
+   "available": 500,
+   "min": 50,
+   "max": 400,
+   "payments": [
+    "Skrill"
+   ],
+   "orders": 10,
+   "completionRate": 0.8
+  }
+ ]
+}

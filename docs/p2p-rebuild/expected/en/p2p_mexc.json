@@ -1,0 +1,101 @@
+{
+ "title": "MEXC P2P Compilation: USDT Merchant Ads by Fiat Currency | StockPrice",
+ "description": "MEXC P2P order books for 3 fiat currencies: merchant ads for buying and selling USDT, with prices, limits and payment methods.",
+ "canonical": "{ORIGIN}/p2p/mexc",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/mexc",
+  "x-default": "{ORIGIN}/p2p/mexc",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/mexc"
+ },
+ "ogTitle": "MEXC P2P Compilation: USDT Merchant Ads by Fiat Currency | StockPrice",
+ "ogDescription": "MEXC P2P order books for 3 fiat currencies: merchant ads for buying and selling USDT, with prices, limits and payment methods.",
+ "ogUrl": "{ORIGIN}/p2p/mexc",
+ "h1": [
+  "MEXC P2P Compilation"
+ ],
+ "h2": [
+  "MEXC P2P markets",
+  "Other exchanges"
+ ],
+ "links": [
+  "/",
+  "/p2p",
+  "/p2p/mexc/cad",
+  "/p2p/mexc/eur",
+  "/p2p/mexc/ngn",
+  "/p2p/binance",
+  "/p2p/okx",
+  "/p2p/bitget",
+  "/p2p/toobit"
+ ],
+ "text": "Home P2P Compilation MEXC P2P Compilation MEXC P2P Compilation MEXC P2P order books for 3 fiat currencies: merchant ads for buying and selling USDT, with prices, limits and payment methods. MEXC P2P markets MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P Other exchanges Binance P2P Compilation OKX P2P Compilation Bitget P2P Compilation Toobit P2P Compilation P2P data is a point-in-time snapshot for information only and is not investment advice. Prices and availability change constantly; verify them on the exchange before trading. Trading digital assets involves risk.",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/p2p/mexc",
+     "url": "{ORIGIN}/p2p/mexc",
+     "name": "MEXC P2P Compilation",
+     "description": "MEXC P2P order books for 3 fiat currencies: merchant ads for buying and selling USDT, with prices, limits and payment methods.",
+     "inLanguage": "en",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/p2p/mexc#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{ORIGIN}"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P Compilation",
+       "item": "{ORIGIN}/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "MEXC P2P Compilation",
+       "item": "{ORIGIN}/p2p/mexc"
+      }
+     ],
+     "@id": "{ORIGIN}/p2p/mexc#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 3,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "MEXC CAD P2P",
+       "url": "{ORIGIN}/p2p/mexc/cad"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "MEXC EUR P2P",
+       "url": "{ORIGIN}/p2p/mexc/eur"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "MEXC NGN P2P",
+       "url": "{ORIGIN}/p2p/mexc/ngn"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

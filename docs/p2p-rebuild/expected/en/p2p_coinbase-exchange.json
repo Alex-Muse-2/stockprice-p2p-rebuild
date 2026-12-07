@@ -1,0 +1,78 @@
+{
+ "title": "Coinbase Exchange P2P Compilation: Coinbase Exchange vs MEXC P2P by Fiat Currency | StockPrice",
+ "description": "Does Coinbase Exchange have a P2P market? See what is known about Coinbase Exchange P2P and browse MEXC P2P order books by fiat currency.",
+ "canonical": "{ORIGIN}/p2p/coinbase-exchange",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/coinbase-exchange",
+  "x-default": "{ORIGIN}/p2p/coinbase-exchange",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/coinbase-exchange"
+ },
+ "ogTitle": "Coinbase Exchange P2P Compilation: Coinbase Exchange vs MEXC P2P by Fiat Currency | StockPrice",
+ "ogDescription": "Does Coinbase Exchange have a P2P market? See what is known about Coinbase Exchange P2P and browse MEXC P2P order books by fiat currency.",
+ "ogUrl": "{ORIGIN}/p2p/coinbase-exchange",
+ "h1": [
+  "Coinbase Exchange P2P Compilation"
+ ],
+ "h2": [
+  "About Coinbase Exchange P2P",
+  "MEXC P2P markets",
+  "Other exchanges"
+ ],
+ "links": [
+  "/",
+  "/p2p",
+  "/p2p/mexc/cad",
+  "/p2p/mexc/eur",
+  "/p2p/mexc/ngn",
+  "/p2p/binance",
+  "/p2p/okx",
+  "/p2p/bitget",
+  "/p2p/toobit"
+ ],
+ "text": "Home P2P Compilation Coinbase Exchange P2P Compilation Coinbase Exchange P2P Compilation Coinbase Exchange does not operate a peer-to-peer (P2P) marketplace, so there are no Coinbase Exchange merchant ads to compare. Below are the MEXC P2P order books by fiat currency. About Coinbase Exchange P2P Coinbase Exchange is ranked #2 in the CoinMarketCap exchange ranking. It offers exchange trading but no peer-to-peer marketplace where users trade with merchants for local currency. If you are looking for P2P trading, the MEXC markets below list merchant ads for each supported fiat currency. MEXC P2P markets MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P Other exchanges Binance P2P Compilation OKX P2P Compilation Bitget P2P Compilation Toobit P2P Compilation P2P data is a point-in-time snapshot for information only and is not investment advice. Prices and availability change constantly; verify them on the exchange before trading. Trading digital assets involves risk.",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/p2p/coinbase-exchange",
+     "url": "{ORIGIN}/p2p/coinbase-exchange",
+     "name": "Coinbase Exchange P2P Compilation",
+     "description": "Coinbase Exchange does not operate a peer-to-peer (P2P) marketplace, so there are no Coinbase Exchange merchant ads to compare. Below are the MEXC P2P order books by fiat currency.",
+     "inLanguage": "en",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/p2p/coinbase-exchange#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{ORIGIN}"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P Compilation",
+       "item": "{ORIGIN}/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Coinbase Exchange P2P Compilation",
+       "item": "{ORIGIN}/p2p/coinbase-exchange"
+      }
+     ],
+     "@id": "{ORIGIN}/p2p/coinbase-exchange#breadcrumb"
+    }
+   ]
+  }
+ ]
+}

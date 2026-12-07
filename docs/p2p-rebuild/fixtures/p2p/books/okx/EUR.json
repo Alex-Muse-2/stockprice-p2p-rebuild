@@ -1,0 +1,10 @@
+{
+ "exchange": "okx",
+ "fiat": "EUR",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:46:00Z",
+ "sourceUrl": "https://www.okx.com/p2p-markets/eur/buy-usdt",
+ "buy": [],
+ "sell": []
+}

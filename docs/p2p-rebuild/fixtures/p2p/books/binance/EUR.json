@@ -1,0 +1,75 @@
+{
+ "exchange": "binance",
+ "fiat": "EUR",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:43:00Z",
+ "sourceUrl": "https://p2p.binance.com/",
+ "buyTotal": 3,
+ "sellTotal": 2,
+ "buy": [
+  {
+   "merchant": "BinEU_1",
+   "price": 0.8613,
+   "available": 1500,
+   "min": 10,
+   "max": 3000,
+   "payments": [
+    "SEPA",
+    "Revolut"
+   ],
+   "orders": 7000,
+   "completionRate": 0.99
+  },
+  {
+   "merchant": "BinEU_2",
+   "price": 0.863,
+   "available": 2600,
+   "min": 15,
+   "max": 5000,
+   "payments": [
+    "SEPA Instant"
+   ],
+   "orders": 500,
+   "completionRate": 0.97
+  },
+  {
+   "merchant": "BinEU_3_with_a_very_long_advertiser_name_that_goes_past_the_sixty_character_limit",
+   "price": 0.865,
+   "available": 500,
+   "min": 100,
+   "max": 400,
+   "payments": [
+    "Wise"
+   ],
+   "orders": 20,
+   "completionRate": 0.9
+  }
+ ],
+ "sell": [
+  {
+   "merchant": "BinEU_1",
+   "price": 0.8588,
+   "available": 2000,
+   "min": 10,
+   "max": 3000,
+   "payments": [
+    "SEPA"
+   ],
+   "orders": 7000,
+   "completionRate": 0.99
+  },
+  {
+   "merchant": "BinEU_4",
+   "price": 0.857,
+   "available": 800,
+   "min": 30,
+   "max": 600,
+   "payments": [
+    "N26"
+   ],
+   "orders": 15,
+   "completionRate": 0.85
+  }
+ ]
+}

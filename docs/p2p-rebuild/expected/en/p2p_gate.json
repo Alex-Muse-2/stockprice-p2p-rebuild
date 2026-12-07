@@ -1,0 +1,78 @@
+{
+ "title": "Gate P2P Compilation: Gate vs MEXC P2P by Fiat Currency | StockPrice",
+ "description": "Does Gate have a P2P market? See what is known about Gate P2P and browse MEXC P2P order books by fiat currency.",
+ "canonical": "{ORIGIN}/p2p/gate",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/gate",
+  "x-default": "{ORIGIN}/p2p/gate",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/gate"
+ },
+ "ogTitle": "Gate P2P Compilation: Gate vs MEXC P2P by Fiat Currency | StockPrice",
+ "ogDescription": "Does Gate have a P2P market? See what is known about Gate P2P and browse MEXC P2P order books by fiat currency.",
+ "ogUrl": "{ORIGIN}/p2p/gate",
+ "h1": [
+  "Gate P2P Compilation"
+ ],
+ "h2": [
+  "About Gate P2P",
+  "MEXC P2P markets",
+  "Other exchanges"
+ ],
+ "links": [
+  "/",
+  "/p2p",
+  "/p2p/mexc/cad",
+  "/p2p/mexc/eur",
+  "/p2p/mexc/ngn",
+  "/p2p/binance",
+  "/p2p/okx",
+  "/p2p/bitget",
+  "/p2p/toobit"
+ ],
+ "text": "Home P2P Compilation Gate P2P Compilation Gate P2P Compilation No Gate P2P order book has been captured yet. Below are the MEXC P2P order books by fiat currency. About Gate P2P Gate is ranked #21 in the CoinMarketCap exchange ranking and runs a P2P marketplace where users trade crypto directly with advertisers for local currency. This page tracks the 0 fiat markets that both Gate and MEXC list, using USDT as the traded asset. MEXC P2P markets MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P Other exchanges Binance P2P Compilation OKX P2P Compilation Bitget P2P Compilation Toobit P2P Compilation P2P data is a point-in-time snapshot for information only and is not investment advice. Prices and availability change constantly; verify them on the exchange before trading. Trading digital assets involves risk.",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/p2p/gate",
+     "url": "{ORIGIN}/p2p/gate",
+     "name": "Gate P2P Compilation",
+     "description": "No Gate P2P order book has been captured yet. Below are the MEXC P2P order books by fiat currency.",
+     "inLanguage": "en",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/p2p/gate#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{ORIGIN}"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P Compilation",
+       "item": "{ORIGIN}/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Gate P2P Compilation",
+       "item": "{ORIGIN}/p2p/gate"
+      }
+     ],
+     "@id": "{ORIGIN}/p2p/gate#breadcrumb"
+    }
+   ]
+  }
+ ]
+}

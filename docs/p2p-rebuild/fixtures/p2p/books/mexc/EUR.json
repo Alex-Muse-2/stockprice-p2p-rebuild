@@ -1,0 +1,76 @@
+{
+ "exchange": "mexc",
+ "fiat": "EUR",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:41:10Z",
+ "sourceUrl": "https://www.mexc.com/buy-crypto/p2p",
+ "buyTotal": 3,
+ "sellTotal": 2,
+ "buy": [
+  {
+   "merchant": "EuroDesk",
+   "price": 0.8612,
+   "available": 2000,
+   "min": 10,
+   "max": 2500,
+   "payments": [
+    "SEPA",
+    "Revolut"
+   ],
+   "orders": 900,
+   "completionRate": 0.98
+  },
+  {
+   "merchant": "SepaFast",
+   "price": 0.8625,
+   "available": 1500,
+   "min": 20,
+   "max": 1000,
+   "payments": [
+    "SEPA Instant"
+   ],
+   "orders": 150,
+   "completionRate": 0.95
+  },
+  {
+   "merchant": "Wiser",
+   "price": 0.864,
+   "available": 700,
+   "min": 50,
+   "max": 600,
+   "payments": [
+    "Wise",
+    "SEPA"
+   ],
+   "orders": 2000,
+   "completionRate": 0.999
+  }
+ ],
+ "sell": [
+  {
+   "merchant": "EuroDesk",
+   "price": 0.859,
+   "available": 1800,
+   "min": 10,
+   "max": 2000,
+   "payments": [
+    "SEPA"
+   ],
+   "orders": 900,
+   "completionRate": 0.98
+  },
+  {
+   "merchant": "BuyerEU",
+   "price": 0.8575,
+   "available": 900,
+   "min": 25,
+   "max": 700,
+   "payments": [
+    "Revolut"
+   ],
+   "orders": 60,
+   "completionRate": 0.92
+  }
+ ]
+}

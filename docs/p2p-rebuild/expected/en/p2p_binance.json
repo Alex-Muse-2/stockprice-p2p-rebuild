@@ -1,0 +1,97 @@
+{
+ "title": "Binance P2P Compilation: Binance vs MEXC P2P by Fiat Currency | StockPrice",
+ "description": "Binance P2P compared with MEXC P2P in 2 fiat currencies: best USDT buy and sell prices, number of merchant ads and available volume for each market.",
+ "canonical": "{ORIGIN}/p2p/binance",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/binance",
+  "x-default": "{ORIGIN}/p2p/binance",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/binance"
+ },
+ "ogTitle": "Binance P2P Compilation: Binance vs MEXC P2P by Fiat Currency | StockPrice",
+ "ogDescription": "Binance P2P compared with MEXC P2P in 2 fiat currencies: best USDT buy and sell prices, number of merchant ads and available volume for each market.",
+ "ogUrl": "{ORIGIN}/p2p/binance",
+ "h1": [
+  "Binance P2P Compilation"
+ ],
+ "h2": [
+  "About Binance P2P",
+  "MEXC P2P markets",
+  "Other exchanges"
+ ],
+ "links": [
+  "/",
+  "/p2p",
+  "/p2p/binance/cad",
+  "/p2p/binance/eur",
+  "/p2p/mexc/cad",
+  "/p2p/mexc/eur",
+  "/p2p/mexc/ngn",
+  "/p2p/okx",
+  "/p2p/bitget",
+  "/p2p/toobit"
+ ],
+ "text": "Home P2P Compilation Binance P2P Compilation Binance P2P Compilation Binance P2P markets compared with MEXC P2P for 2 fiat currencies. Open a currency to see both order books side by side. Fiat Binance best buy MEXC best buy Binance best sell MEXC best sell Binance ads MEXC ads Snapshot result Binance CAD P2P Canadian Dollar 1.3950 CAD 1.3990 CAD 1.3990 CAD 1.3950 CAD 11 8 See both books Binance EUR P2P Euro 0.86130 EUR 0.86120 EUR 0.85880 EUR 0.85900 EUR 5 5 Comparable About Binance P2P Binance is ranked #1 in the CoinMarketCap exchange ranking and runs a P2P marketplace where users trade crypto directly with advertisers for local currency. This page tracks the 2 fiat markets that both Binance and MEXC list, using USDT as the traded asset. MEXC P2P markets MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P Other exchanges OKX P2P Compilation Bitget P2P Compilation Toobit P2P Compilation P2P data is a point-in-time snapshot for information only and is not investment advice. Prices and availability change constantly; verify them on the exchange before trading. Trading digital assets involves risk.",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/p2p/binance",
+     "url": "{ORIGIN}/p2p/binance",
+     "name": "Binance P2P Compilation",
+     "description": "Binance P2P markets compared with MEXC P2P for 2 fiat currencies. Open a currency to see both order books side by side.",
+     "inLanguage": "en",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/p2p/binance#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{ORIGIN}"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P Compilation",
+       "item": "{ORIGIN}/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Binance P2P Compilation",
+       "item": "{ORIGIN}/p2p/binance"
+      }
+     ],
+     "@id": "{ORIGIN}/p2p/binance#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 2,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Binance CAD P2P",
+       "url": "{ORIGIN}/p2p/binance/cad"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Binance EUR P2P",
+       "url": "{ORIGIN}/p2p/binance/eur"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

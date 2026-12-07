@@ -1,0 +1,51 @@
+{
+ "exchange": "okx",
+ "fiat": "CAD",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:42:30Z",
+ "sourceUrl": "https://www.okx.com/p2p-markets/cad/buy-usdt",
+ "buyTotal": 2,
+ "sellTotal": 1,
+ "buy": [
+  {
+   "merchant": "okx_cad_1",
+   "price": 1.401,
+   "available": 300,
+   "min": 100,
+   "max": 400,
+   "payments": [
+    "Interac e-Transfer"
+   ],
+   "orders": 150,
+   "completionRate": 0.93
+  },
+  {
+   "merchant": "okx_cad_2",
+   "price": 1.408,
+   "available": 250,
+   "min": 50,
+   "max": 1000,
+   "payments": [
+    "Wise"
+   ],
+   "orders": 80,
+   "completionRate": 0.9,
+   "shared": "binance"
+  }
+ ],
+ "sell": [
+  {
+   "merchant": "okx_cad_1",
+   "price": 1.389,
+   "available": 400,
+   "min": 100,
+   "max": 500,
+   "payments": [
+    "Interac e-Transfer"
+   ],
+   "orders": 150,
+   "completionRate": 0.93
+  }
+ ]
+}

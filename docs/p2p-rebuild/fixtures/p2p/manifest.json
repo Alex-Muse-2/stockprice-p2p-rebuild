@@ -1,0 +1,119 @@
+{
+ "generatedAt": "2026-12-01T12:00:00.000Z",
+ "exchanges": [
+  {
+   "rank": 14,
+   "name": "Toobit",
+   "slug": "toobit",
+   "p2p": true,
+   "p2pUrl": "https://www.toobit.com/en-US/p2p"
+  },
+  {
+   "rank": 1,
+   "name": "Binance",
+   "slug": "binance",
+   "p2p": true,
+   "p2pUrl": "https://p2p.binance.com/"
+  },
+  {
+   "rank": 40,
+   "name": "Bad Slug",
+   "slug": "Bad_Slug",
+   "p2p": true,
+   "p2pUrl": null
+  },
+  {
+   "rank": 9,
+   "name": "MEXC",
+   "slug": "mexc",
+   "p2p": true,
+   "p2pUrl": "https://www.mexc.com/buy-crypto/p2p"
+  },
+  {
+   "rank": 2,
+   "name": "Coinbase Exchange",
+   "slug": "coinbase-exchange",
+   "p2p": false,
+   "p2pUrl": null
+  },
+  {
+   "rank": 3,
+   "name": "OKX",
+   "slug": "okx",
+   "p2p": true,
+   "p2pUrl": "https://www.okx.com/p2p-markets"
+  },
+  {
+   "rank": 30,
+   "name": "DeepCoin",
+   "slug": "deepcoin",
+   "p2p": null,
+   "p2pUrl": null
+  },
+  {
+   "rank": 6,
+   "name": "Bitget",
+   "slug": "bitget",
+   "p2p": true,
+   "p2pUrl": "https://www.bitget.com/p2p-trade"
+  },
+  {
+   "rank": 21,
+   "name": "Gate",
+   "slug": "gate",
+   "p2p": true,
+   "p2pUrl": "https://www.gate.com/p2p"
+  }
+ ],
+ "fiats": [
+  {
+   "code": "NGN",
+   "name": "Nigerian Naira"
+  },
+  {
+   "code": "CAD",
+   "name": "Canadian Dollar"
+  },
+  {
+   "code": "usd",
+   "name": "bad code"
+  },
+  {
+   "code": "EUR",
+   "name": "Euro"
+  },
+  {
+   "code": "BRL",
+   "name": "Brazilian Real"
+  }
+ ],
+ "markets": {
+  "mexc": {
+   "CAD": "2026-12-01T11:40:05Z",
+   "EUR": "2026-12-01T11:41:10Z",
+   "NGN": "2026-12-01T11:48:00Z"
+  },
+  "okx": {
+   "CAD": "2026-12-01T11:42:30Z",
+   "EUR": "2026-12-01T11:46:00Z"
+  },
+  "binance": {
+   "CAD": "2026-12-01T11:38:00Z",
+   "EUR": "2026-12-01T11:43:00Z",
+   "BRL": "2026-12-01T11:47:00Z",
+   "XXX": "2026-12-01T11:47:30Z"
+  },
+  "bitget": {
+   "EUR": "2026-12-01T11:44:20Z"
+  },
+  "toobit": {
+   "EUR": "2026-12-01T11:45:00Z"
+  }
+ },
+ "refs": {
+  "CAD": 1.4,
+  "EUR": 0.86,
+  "NGN": 1500,
+  "BRL": 5.42
+ }
+}

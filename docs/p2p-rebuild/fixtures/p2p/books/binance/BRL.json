@@ -1,0 +1,23 @@
+{
+ "exchange": "binance",
+ "fiat": "BRL",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:47:00Z",
+ "sourceUrl": "https://p2p.binance.com/",
+ "buy": [
+  {
+   "merchant": "BR_One",
+   "price": 5.42,
+   "available": 1000,
+   "min": 50,
+   "max": 5000,
+   "payments": [
+    "Pix"
+   ],
+   "orders": 100,
+   "completionRate": 0.99
+  }
+ ],
+ "sell": []
+}

@@ -1,0 +1,104 @@
+{
+ "title": "P2P Compilation: Compare Exchange P2P Merchant Ads with MEXC | StockPrice",
+ "description": "Side-by-side P2P order books: compare USDT merchant ads on 4 crypto exchanges with MEXC P2P across 3 fiat currencies — prices, available volume, limits and payment methods.",
+ "canonical": "{ORIGIN}/p2p",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p",
+  "x-default": "{ORIGIN}/p2p",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p"
+ },
+ "ogTitle": "P2P Compilation: Compare Exchange P2P Merchant Ads with MEXC | StockPrice",
+ "ogDescription": "Side-by-side P2P order books: compare USDT merchant ads on 4 crypto exchanges with MEXC P2P across 3 fiat currencies — prices, available volume, limits and payment methods.",
+ "ogUrl": "{ORIGIN}/p2p",
+ "h1": [
+  "P2P Compilation: Exchange P2P Markets Compared with MEXC"
+ ],
+ "h2": [
+  "Exchanges with a P2P market",
+  "MEXC P2P by fiat currency",
+  "Other exchanges"
+ ],
+ "links": [
+  "/",
+  "/p2p/binance",
+  "/p2p/okx",
+  "/p2p/bitget",
+  "/p2p/toobit",
+  "/p2p/mexc/cad",
+  "/p2p/mexc/eur",
+  "/p2p/mexc/ngn",
+  "/p2p/coinbase-exchange",
+  "/p2p/gate",
+  "/p2p/deepcoin"
+ ],
+ "text": "Home P2P Compilation P2P Compilation: Exchange P2P Markets Compared with MEXC USDT merchant ads from the P2P markets of major exchanges, set next to MEXC P2P for the same fiat currency. 4 exchanges and 3 fiat currencies are covered. Exchanges with a P2P market Pick an exchange to see its fiat markets compared with MEXC. Binance P2P Compilation Rank #1 · 2 fiat markets OKX P2P Compilation Rank #3 · 2 fiat markets Bitget P2P Compilation Rank #6 · 1 fiat market Toobit P2P Compilation Rank #14 · 1 fiat market MEXC P2P by fiat currency The MEXC P2P order book for each supported fiat currency. MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P Other exchanges These exchanges do not run a P2P market, or their P2P market has not been captured yet. Coinbase Exchange P2P Compilation Gate P2P Compilation DeepCoin P2P Compilation P2P data is a point-in-time snapshot for information only and is not investment advice. Prices and availability change constantly; verify them on the exchange before trading. Trading digital assets involves risk.",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/p2p",
+     "url": "{ORIGIN}/p2p",
+     "name": "P2P Compilation: Exchange P2P Markets Compared with MEXC",
+     "description": "Side-by-side P2P order books: compare USDT merchant ads on 4 crypto exchanges with MEXC P2P across 3 fiat currencies — prices, available volume, limits and payment methods.",
+     "inLanguage": "en",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/p2p#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{ORIGIN}"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P Compilation",
+       "item": "{ORIGIN}/p2p"
+      }
+     ],
+     "@id": "{ORIGIN}/p2p#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 4,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Binance P2P Compilation",
+       "url": "{ORIGIN}/p2p/binance"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "OKX P2P Compilation",
+       "url": "{ORIGIN}/p2p/okx"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bitget P2P Compilation",
+       "url": "{ORIGIN}/p2p/bitget"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Toobit P2P Compilation",
+       "url": "{ORIGIN}/p2p/toobit"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

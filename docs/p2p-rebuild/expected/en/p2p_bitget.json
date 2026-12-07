@@ -1,0 +1,90 @@
+{
+ "title": "Bitget P2P Compilation: Bitget vs MEXC P2P by Fiat Currency | StockPrice",
+ "description": "Bitget P2P compared with MEXC P2P in 1 fiat currencies: best USDT buy and sell prices, number of merchant ads and available volume for each market.",
+ "canonical": "{ORIGIN}/p2p/bitget",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/bitget",
+  "x-default": "{ORIGIN}/p2p/bitget",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/bitget"
+ },
+ "ogTitle": "Bitget P2P Compilation: Bitget vs MEXC P2P by Fiat Currency | StockPrice",
+ "ogDescription": "Bitget P2P compared with MEXC P2P in 1 fiat currencies: best USDT buy and sell prices, number of merchant ads and available volume for each market.",
+ "ogUrl": "{ORIGIN}/p2p/bitget",
+ "h1": [
+  "Bitget P2P Compilation"
+ ],
+ "h2": [
+  "About Bitget P2P",
+  "MEXC P2P markets",
+  "Other exchanges"
+ ],
+ "links": [
+  "/",
+  "/p2p",
+  "/p2p/bitget/eur",
+  "/p2p/mexc/cad",
+  "/p2p/mexc/eur",
+  "/p2p/mexc/ngn",
+  "/p2p/binance",
+  "/p2p/okx",
+  "/p2p/toobit"
+ ],
+ "text": "Home P2P Compilation Bitget P2P Compilation Bitget P2P Compilation Bitget P2P markets compared with MEXC P2P for 1 fiat currency. Open a currency to see both order books side by side. Fiat Bitget best buy MEXC best buy Bitget best sell MEXC best sell Bitget ads MEXC ads Snapshot result Bitget EUR P2P Euro 0.86300 EUR 0.86120 EUR 0.85800 EUR 0.85900 EUR 5 5 MEXC ahead About Bitget P2P Bitget is ranked #6 in the CoinMarketCap exchange ranking and runs a P2P marketplace where users trade crypto directly with advertisers for local currency. This page tracks the 1 fiat market that both Bitget and MEXC list, using USDT as the traded asset. MEXC P2P markets MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P Other exchanges Binance P2P Compilation OKX P2P Compilation Toobit P2P Compilation P2P data is a point-in-time snapshot for information only and is not investment advice. Prices and availability change constantly; verify them on the exchange before trading. Trading digital assets involves risk.",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/p2p/bitget",
+     "url": "{ORIGIN}/p2p/bitget",
+     "name": "Bitget P2P Compilation",
+     "description": "Bitget P2P markets compared with MEXC P2P for 1 fiat currency. Open a currency to see both order books side by side.",
+     "inLanguage": "en",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/p2p/bitget#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{ORIGIN}"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P Compilation",
+       "item": "{ORIGIN}/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bitget P2P Compilation",
+       "item": "{ORIGIN}/p2p/bitget"
+      }
+     ],
+     "@id": "{ORIGIN}/p2p/bitget#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 1,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Bitget EUR P2P",
+       "url": "{ORIGIN}/p2p/bitget/eur"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

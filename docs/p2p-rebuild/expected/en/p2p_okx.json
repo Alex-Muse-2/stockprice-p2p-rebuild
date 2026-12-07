@@ -1,0 +1,97 @@
+{
+ "title": "OKX P2P Compilation: OKX vs MEXC P2P by Fiat Currency | StockPrice",
+ "description": "OKX P2P compared with MEXC P2P in 2 fiat currencies: best USDT buy and sell prices, number of merchant ads and available volume for each market.",
+ "canonical": "{ORIGIN}/p2p/okx",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/okx",
+  "x-default": "{ORIGIN}/p2p/okx",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/okx"
+ },
+ "ogTitle": "OKX P2P Compilation: OKX vs MEXC P2P by Fiat Currency | StockPrice",
+ "ogDescription": "OKX P2P compared with MEXC P2P in 2 fiat currencies: best USDT buy and sell prices, number of merchant ads and available volume for each market.",
+ "ogUrl": "{ORIGIN}/p2p/okx",
+ "h1": [
+  "OKX P2P Compilation"
+ ],
+ "h2": [
+  "About OKX P2P",
+  "MEXC P2P markets",
+  "Other exchanges"
+ ],
+ "links": [
+  "/",
+  "/p2p",
+  "/p2p/okx/cad",
+  "/p2p/okx/eur",
+  "/p2p/mexc/cad",
+  "/p2p/mexc/eur",
+  "/p2p/mexc/ngn",
+  "/p2p/binance",
+  "/p2p/bitget",
+  "/p2p/toobit"
+ ],
+ "text": "Home P2P Compilation OKX P2P Compilation OKX P2P Compilation OKX P2P markets compared with MEXC P2P for 2 fiat currencies. Open a currency to see both order books side by side. Fiat OKX best buy MEXC best buy OKX best sell MEXC best sell OKX ads MEXC ads Snapshot result OKX CAD P2P Canadian Dollar 1.4010 CAD 1.3990 CAD 1.3890 CAD 1.3950 CAD 3 8 MEXC ahead OKX EUR P2P Euro — 0.86120 EUR — 0.85900 EUR 0 5 Only MEXC had ads About OKX P2P OKX is ranked #3 in the CoinMarketCap exchange ranking and runs a P2P marketplace where users trade crypto directly with advertisers for local currency. This page tracks the 2 fiat markets that both OKX and MEXC list, using USDT as the traded asset. MEXC P2P markets MEXC CAD P2P MEXC EUR P2P MEXC NGN P2P Other exchanges Binance P2P Compilation Bitget P2P Compilation Toobit P2P Compilation P2P data is a point-in-time snapshot for information only and is not investment advice. Prices and availability change constantly; verify them on the exchange before trading. Trading digital assets involves risk.",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "{ORIGIN}/p2p/okx",
+     "url": "{ORIGIN}/p2p/okx",
+     "name": "OKX P2P Compilation",
+     "description": "OKX P2P markets compared with MEXC P2P for 2 fiat currencies. Open a currency to see both order books side by side.",
+     "inLanguage": "en",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/p2p/okx#breadcrumb"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "{ORIGIN}"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P Compilation",
+       "item": "{ORIGIN}/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "OKX P2P Compilation",
+       "item": "{ORIGIN}/p2p/okx"
+      }
+     ],
+     "@id": "{ORIGIN}/p2p/okx#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "numberOfItems": 2,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "OKX CAD P2P",
+       "url": "{ORIGIN}/p2p/okx/cad"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "OKX EUR P2P",
+       "url": "{ORIGIN}/p2p/okx/eur"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

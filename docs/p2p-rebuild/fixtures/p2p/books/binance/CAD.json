@@ -1,0 +1,163 @@
+{
+ "exchange": "binance",
+ "fiat": "CAD",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:38:00Z",
+ "sourceUrl": "https://p2p.binance.com/",
+ "buyTotal": 64,
+ "sellTotal": 51,
+ "buy": [
+  {
+   "merchant": "BinCAD_A",
+   "price": 1.395,
+   "available": 5000,
+   "min": 20,
+   "max": 10000,
+   "payments": [
+    "Interac e-Transfer",
+    "Wise",
+    "Bank Transfer",
+    "Revolut",
+    "PayPal",
+    "Zelle"
+   ],
+   "orders": 5000,
+   "completionRate": 0.998
+  },
+  {
+   "merchant": "BinCAD_B",
+   "price": 1.396,
+   "available": 8000,
+   "min": 10,
+   "max": 20000,
+   "payments": [
+    "Interac e-Transfer"
+   ],
+   "orders": 12000,
+   "completionRate": 0.99
+  },
+  {
+   "merchant": "BinCAD_C",
+   "price": "1.3970",
+   "available": 4000,
+   "min": 15,
+   "max": 9000,
+   "payments": [
+    "Wise"
+   ],
+   "orders": 300,
+   "completionRate": 0.97
+  },
+  {
+   "merchant": "BinCAD_D",
+   "price": 1.3985,
+   "available": 2500,
+   "min": 50,
+   "max": 6000,
+   "payments": [
+    "Interac e-Transfer",
+    "Wise"
+   ],
+   "orders": 950,
+   "completionRate": 0.981
+  },
+  {
+   "merchant": "BinCAD_E",
+   "price": 1.4,
+   "available": 1500,
+   "min": 100,
+   "max": 2000,
+   "payments": [
+    "Bank Transfer"
+   ],
+   "orders": 77,
+   "completionRate": 0.94
+  },
+  {
+   "merchant": "BinCAD_F",
+   "price": 1.4025,
+   "available": 900,
+   "min": 100,
+   "max": 1200,
+   "payments": [
+    "Revolut"
+   ],
+   "orders": 41,
+   "completionRate": 0.9
+  },
+  {
+   "merchant": "BinCAD_Broken",
+   "price": 0,
+   "available": 100,
+   "min": 10,
+   "max": 20,
+   "payments": [
+    "Interac e-Transfer"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "merchant": "BinCAD_B",
+   "price": 1.399,
+   "available": 6000,
+   "min": 10,
+   "max": 20000,
+   "payments": [
+    "Interac e-Transfer"
+   ],
+   "orders": 12000,
+   "completionRate": 0.99
+  },
+  {
+   "merchant": "BinCAD_A",
+   "price": 1.398,
+   "available": 3000,
+   "min": 20,
+   "max": 10000,
+   "payments": [
+    "Interac e-Transfer",
+    "Wise"
+   ],
+   "orders": 5000,
+   "completionRate": 0.998
+  },
+  {
+   "merchant": "BinCAD_G",
+   "price": 1.3975,
+   "available": 2000,
+   "min": 25,
+   "max": 3000,
+   "payments": [
+    "Wise"
+   ],
+   "orders": 610,
+   "completionRate": 0.975
+  },
+  {
+   "merchant": "BinCAD_H",
+   "price": 1.396,
+   "available": 1200,
+   "min": 50,
+   "max": 1500,
+   "payments": [
+    "PayPal"
+   ],
+   "orders": 33,
+   "completionRate": 0.91
+  },
+  {
+   "merchant": "BinCAD_I",
+   "price": 1.3955,
+   "available": 700,
+   "min": 100,
+   "max": 900,
+   "payments": [
+    "Zelle"
+   ],
+   "orders": 18,
+   "completionRate": 0.88
+  }
+ ]
+}

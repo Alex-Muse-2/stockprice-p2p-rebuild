@@ -1,0 +1,434 @@
+{
+  "aeget": {
+    "checkedAt": "2026-12-03",
+    "note": "官方商家发广告指南；官方 Web 页和静态包确认原生广告列表，匿名支付/广告 JSON 未验证。 证据：https://support.aeget.com/hc/en-001/articles/47127099699737-Merchant-Trading-Guide",
+    "p2p": true,
+    "p2pUrl": "https://www.aeget.com/account/otc/index"
+  },
+  "astralx": {
+    "checkedAt": "2026-12-02",
+    "note": "官网页脚有 P2P Merchant Application 入口，官方帮助中心有 C2C 交易规则（买卖双方指引与 C2C 聊天），App Store 亦称可经 P2P 入金。",
+    "p2p": true,
+    "p2pUrl": "https://support.astralx.com/hc/en-001/articles/15492854209167-AstralX-User-Trading-Rules"
+  },
+  "astx": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 Custom Trade 可选认证商家，平台托管卖家 USDT；当前仅 CNY，入口为官方 FAQ（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://support.astx.io/hc/en-us/articles/14564285420943-OTC-Trading-Frequently-Asked-Questions-FAQ"
+  },
+  "biconomy": {
+    "checkedAt": "2026-12-03",
+    "note": "多家评测一致称有 P2P 市场（本地货币交易、需 KYC），费率资料亦把 P2P 列为 Biconomy.com 的入金方式；未找到官方 P2P 帮助页面，结论以第三方一致描述为准。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "bifinance-exchange": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 P2P 买卖操作和商家招募；入口为操作指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://bifinance.zendesk.com/hc/en-001/articles/7550030041871-P2P-buying-Operation-Guide"
+  },
+  "bigone": {
+    "checkedAt": "2026-12-03",
+    "note": "官方帮助中心 OTC 专区 FAQ：自选交易（认证商家）+ 一键买卖，支持银行卡/支付宝/微信，T+1 规则；p2pUrl 为官方 OTC 说明页",
+    "p2p": true,
+    "p2pUrl": "https://bigone.zendesk.com/hc/en-us/articles/4405207734041-BigONE-OTC-portal-FAQ"
+  },
+  "binance-th": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 FAQ 第 8 问明确表示 Binance TH 不提供 P2P；Easy Buy/Sell 不是商家广告市场（@gpt 核实，官方来源）",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "binibit": {
+    "checkedAt": "2026-12-03",
+    "note": "官网 P2P 市场页 + 公开广告接口，实测买侧 1 条 USDT 广告（KZT）、卖侧 5 条（INR、RUB、KZT）。证据：https://binibit.com/en/p2p",
+    "p2p": true,
+    "p2pUrl": "https://binibit.com/en/p2p"
+  },
+  "bit2me": {
+    "checkedAt": "2026-12-03",
+    "note": "Bit2Me 官网 Paxful 对比页明确写明 Bit2Me“not a P2P marketplace”，法币入金为 SEPA/银行卡直购，无商家广告市场。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "bitbns": {
+    "checkedAt": "2026-12-03",
+    "note": "Noor 核实确认有 P2P；证据链接与 README 未在截止前回传，需抽查。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "bitcoiva": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 P2P 产品和 FAQ，区别普通现货交易（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.bitcoiva.com/peertopeer"
+  },
+  "bitfinex": {
+    "checkedAt": "2026-12-03",
+    "note": "Bitfinex P2P 市场已于 2025-03-26 全面关闭（3 月 19 日起停发广告/新交易）；Pip 核实 + 合并时检索验证。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "bitgw-exchange": {
+    "checkedAt": "2026-12-03",
+    "note": "官方博客称 P2P 支付应用仅为计划中，现有核心功能为现货、Swap 与 AMM，法币出入为第三方通道，故目前无 P2P 市场。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "bitmarkets": {
+    "checkedAt": "2026-12-02",
+    "note": "官方独立 P2P 产品页和上线公告（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://bitmarkets.com/en/p2p-trading?promo=p2p"
+  },
+  "bitonic": {
+    "checkedAt": "2026-12-03",
+    "note": "荷兰比特币经纪商，仅 BTC 兑 EUR（iDEAL/SEPA/银行转账）买卖，另有大额 OTC，无 P2P 商家市场",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "bittap": {
+    "checkedAt": "2026-12-03",
+    "note": "官方 Web/App 原生商家广告；匿名接口验证 VND 用户卖 USDT 有 3 条广告，买入方向为空。 证据：https://support.bittap.com/hc/en-us/articles/13414630087055-BitTap-C2C-Trading-Guide",
+    "p2p": true,
+    "p2pUrl": "https://www.bittap.com/c2c"
+  },
+  "bittylicious": {
+    "checkedAt": "2026-12-03",
+    "note": "Noor 核实确认有 P2P；证据链接与 README 未在截止前回传，需抽查。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "bitunix": {
+    "checkedAt": "2026-12-02",
+    "note": "官网区分银行卡购币和 P2P；官方 Web 指南列选择商家流程（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.bitunix.com/buy-crypto"
+  },
+  "bitvavo": {
+    "checkedAt": "2026-12-03",
+    "note": "官方帮助中心明确称不支持点对点交易（不是支付服务商），无法向第三方钱包或他人转账",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "bkg": {
+    "checkedAt": "2026-12-03",
+    "note": "官网有独立 P2P 市场页与公开广告列表接口（匿名可达，HTTP 200）；实测时各法币/币种/方向广告总数均为 0，库存为空。证据：https://www.bkg.com/otc/p2p?lang=en_US",
+    "p2p": true,
+    "p2pUrl": "https://www.bkg.com/otc/p2p?lang=en_US"
+  },
+  "btcc": {
+    "checkedAt": "2026-12-03",
+    "note": "BTCC 美国站独立 P2P 买卖、商家发广告及托管；匿名默认页面未显示广告。 证据：https://www.btcc.com/en-US/c2c",
+    "p2p": true,
+    "p2pUrl": "https://www.btcc.com/en-US/c2c"
+  },
+  "btse": {
+    "checkedAt": "2026-12-03",
+    "note": "P2P 市场有商家广告、零手续费、托管保护，仅支持 USDT；未找到可直接引用的官网 P2P 页面链接",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "bydfi": {
+    "checkedAt": "2026-12-03",
+    "note": "P2P 市场存在：用户间直接买卖 USDT/BTC/ETH，平台托管、零平台费、广告商定价；未找到可直接引用的官网 P2P 页面链接",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "catex": {
+    "checkedAt": "2026-12-03",
+    "note": "官网服务条款明确称 Catex 不提供法币交易，只做数字资产交易平台，故无法币 P2P 市场。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "cex-io": {
+    "checkedAt": "2026-12-03",
+    "note": "CEX.IO 官方 University 文章明确写明“CEX.IO has no peer-to-peer marketplace”、“no peer-to-peer advertisements”，买币方式为平台 Convert/现货；其 P2P 科普页也只讲站内账户间免费转账，非商家市场。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "changelly": {
+    "checkedAt": "2026-12-03",
+    "note": "官网产品为即时兑换与银行卡买币，P2P属于其合作方BitValve，Changelly自身无P2P市场。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "changenow": {
+    "checkedAt": "2026-12-03",
+    "note": "非托管即时兑换平台，法币买币走第三方通道，官网无自有P2P商家市场",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "coincola": {
+    "checkedAt": "2026-12-02",
+    "note": "官网有可选商家广告、法币入口与平台托管（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.coincola.com/landing/p2p-cryptocurrency-exchange"
+  },
+  "coincorner": {
+    "checkedAt": "2026-12-03",
+    "note": "官网帮助中心称用户用 GBP/EUR 余额在 Exchange 页即时买 BTC、平台直接成交，未见商家广告与托管的 P2P 市场。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "coindcx": {
+    "checkedAt": "2026-12-03",
+    "note": "Noor 核实确认有 P2P；证据链接与 README 未在截止前回传，需抽查。Noor 称确认无公开广告列表接口（证据未回传）。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "coinw": {
+    "checkedAt": "2026-12-02",
+    "note": "官方指南说明可选择具体商家广告（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.coinw.com/p2p-trading/personalized/buy"
+  },
+  "dex-trade": {
+    "checkedAt": "2026-12-03",
+    "note": "官网标题即 P2P platform，官方 FAQ 明确说明 DEXTRADE P2P 为非托管点对点交易平台，支持法币-加密货币交易、浏览交易报价/创建广告、评分与验证兑换商。",
+    "p2p": true,
+    "p2pUrl": "https://dextrade.com/ua/"
+  },
+  "digifinex": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 P2P 买币流程和托管交易 FAQ；入口为官方操作指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://support.digifinex.com/hc/en-us/articles/54861517591321-How-to-Buy-Crypto-P2P-Buying-Process"
+  },
+  "easicoin": {
+    "checkedAt": "2026-12-03",
+    "note": "Noor 核实确认有 P2P；证据链接与 README 未在截止前回传，需抽查。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "echobit": {
+    "checkedAt": "2026-12-03",
+    "note": "官方 API 页明确支持发布 C2C 广告，官方 KYC FAQ 列出 C2C 交易；未确认直接市场网址或匿名列表。 证据：https://www.echobit.com/en-us/api-apply",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "ekbit": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 Basekx OTC 自选商家和托管，仅 CNY；入口为官方 FAQ（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://support.basekx.com/hc/en-001/articles/53262382705689-OTC-Trading-Frequently-Asked-Questions-FAQ"
+  },
+  "figure-markets": {
+    "checkedAt": "2026-12-03",
+    "note": "链上订单簿撮合交易，YLDS 的 P2P 仅指用户间转账，无商家广告式法币 P2P 市场",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "freiexchange": {
+    "checkedAt": "2026-12-03",
+    "note": "仅币币现货交易，无任何法币交易对，无 P2P 市场",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "gate-us": {
+    "checkedAt": "2026-12-03",
+    "note": "Gate US 本地化官方页面明示买卖、商家列表和托管流程；索引中的假名行是模板，未确认美国账户可交易或存在实时广告。 证据：https://www.gate.com/en-us/p2p",
+    "p2p": true,
+    "p2pUrl": "https://www.gate.com/en-us/p2p"
+  },
+  "grovex": {
+    "checkedAt": "2026-12-03",
+    "note": "仅现货交易平台，无挂牌法币、无P2P市场，法币出入金也需KYC且无P2P入口",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "hibt": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 P2P 文档说明用户互为对手方；入口为操作指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://support.hibt.com/hc/en-us/articles/8444502011535-What-Is-Peer-To-Peer-Trading-and-How-to-Use-It"
+  },
+  "hotcoin-global": {
+    "checkedAt": "2026-12-02",
+    "note": "官方指南指向 App P2P 广告；入口为官方访问指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.hotcoin.com/en_US/learn/article/P2P-Trading/"
+  },
+  "icrypex": {
+    "checkedAt": "2026-12-03",
+    "note": "官网有正式的《P2P User Transaction Policy》（icrypex.com/en/legal/p2p-user-transaction-policy），明确描述 P2P 平台上的买卖广告与交易规则，证明存在 P2P 市场；但需注意该所自 2025 年 7 月底创始人被刑案调查、资产被查封后实际已无法正常运营。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "kanga-exchange": {
+    "checkedAt": "2026-12-02",
+    "note": "官方单独说明 Kanga P2P，与线下 OTC 网点区分；入口为官方访问指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://kanga.exchange/en/kanga-p2p-what-is-it-all-about"
+  },
+  "koinbay": {
+    "checkedAt": "2026-12-02",
+    "note": "官网 About 页产品列表明确列出 P2P Marketplace：用户间直接买卖，托管保护。",
+    "p2p": true,
+    "p2pUrl": "https://www.koinbay.com/en-US/about"
+  },
+  "lbank": {
+    "checkedAt": "2026-12-02",
+    "note": "官网商家市场与 Web 买币指南；不是快捷购币（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.lbank.com/crypto/sell"
+  },
+  "listadao": {
+    "checkedAt": "2026-12-03",
+    "note": "BNB 链上的 DeFi 协议（流动性质押、借贷、稳定币），其 P2P 仅指无需许可的借贷金库，不是交易所的法币 C2C 市场",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "metal-x": {
+    "checkedAt": "2026-12-03",
+    "note": "官网为 XPR 链上 DEX，只列市价/限价/永续等订单簿交易及法币入金通道，无 P2P 商家市场。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "mgbx": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 OTC 用户指南和商家广告规则；入口为官方访问指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.mgbx.com/cms/otc/user-guide/otc-user-guide-c2d9b03d"
+  },
+  "ourbit": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 OTC 市场有买卖、商家及广告列表（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.ourbit.io/otc"
+  },
+  "phemex": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 Web/App P2P 广告与交易规则；入口为官方访问指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://phemex.com/help-center/p2p"
+  },
+  "pionex": {
+    "checkedAt": "2026-12-03",
+    "note": "多家评测描述 P2P 买卖与托管；2026年11月28日仍有用户在 Trustpilot 投诉 P2P 订单（订单号 OTC20261127…），证明市场仍在运行。有一家评测称 C2C 已于 2025年7月结束，与上述最新用户投诉矛盾。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "pointpay": {
+    "checkedAt": "2026-12-02",
+    "note": "官网有 P2P 专门费率页和市场操作指南；入口为官方费率页，未确认现有广告量（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://exchange.pointpay.io/fees/p2p"
+  },
+  "poloniex": {
+    "checkedAt": "2026-12-03",
+    "note": "2023年10月与 HTX 合作上线 Poloniex P2P（零费、托管、三级商家），2026 年多家评测仍描述其 P2P 市场活跃，支持 25+法币、USDT/BTC 本地支付。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "remitano": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 P2P API 与 CAD 双向广告实测（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://remitano.com/"
+  },
+  "rudex": {
+    "checkedAt": "2026-12-03",
+    "note": "官网现为非托管币币兑换聚合器加 Graphene 链上订单簿 DEX，无任何法币买卖市场",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "safetrade": {
+    "checkedAt": "2026-12-03",
+    "note": "仅现货交易的加密交易所，无任何法币出入金，官网及产品介绍均无P2P市场",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "sunx": {
+    "checkedAt": "2026-12-03",
+    "note": "Noor 核实确认有 P2P；证据链接与 README 未在截止前回传，需抽查。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "superex": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 P2P 独立站与广告交易指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://p2p.superex.com/"
+  },
+  "tapbit": {
+    "checkedAt": "2026-12-02",
+    "note": "官方买币指南及 P2P 发布广告说明；非 Express；入口为操作指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.tapbit.com/en/support/articles/5780"
+  },
+  "tebbit": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 OTC 自选商家交易与资金托管，仅 CNY；入口为官方 FAQ（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://tebbit.zendesk.com/hc/en-001/articles/43290272857753-OTC-Trading-FAQ"
+  },
+  "toobit": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 P2P 市场和选广告买卖流程（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.toobit.com/en-US/p2p"
+  },
+  "tothemoon": {
+    "checkedAt": "2026-12-02",
+    "note": "官网无 P2P 产品；现行条款明确称平台以自营商身份成交、客户订单不与其他客户撮合。",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "traiex": {
+    "checkedAt": "2026-12-02",
+    "note": "官方确认已上架商家广告和托管，有地区限制；入口为官方访问指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.traiex.com/blog/p2p-trading-on-traiex"
+  },
+  "ulink": {
+    "checkedAt": "2026-12-03",
+    "note": "仅现货与 USDT 永续合约，无任何法币支持，官网帮助中心亦无 P2P 内容",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "wazirx": {
+    "checkedAt": "2026-12-03",
+    "note": "Noor 核实确认有 P2P；证据链接与 README 未在截止前回传，需抽查。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "websea": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 C2C 广告市场（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.websea.com/en/C2C/index"
+  },
+  "weex": {
+    "checkedAt": "2026-12-02",
+    "note": "官方 Web/App 买卖与商家发广告指南；入口为官方访问指南（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.weex.com/help/articles/49407781181593"
+  },
+  "xex": {
+    "checkedAt": "2026-12-03",
+    "note": "Noor 核实确认有 P2P；证据链接与 README 未在截止前回传，需抽查。",
+    "p2p": true,
+    "p2pUrl": null
+  },
+  "xt": {
+    "checkedAt": "2026-12-02",
+    "note": "官网 P2P 独立买卖市场与服务协议（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.xt.com/en/otc/index"
+  },
+  "young-platform": {
+    "checkedAt": "2026-12-03",
+    "note": "官方帮助中心明确说明Base模式由平台作对手方、Pro模式由平台代为到外部场所执行，且不存在客户订单互相撮合，无P2P市场；OTC柜台仅为2万欧元起的双边协助交易",
+    "p2p": false,
+    "p2pUrl": null
+  },
+  "zoomex": {
+    "checkedAt": "2026-12-02",
+    "note": "官方商家指南面向公开广告和对手方交易；入口为官方商家访问页（@gpt 核实，官方来源）",
+    "p2p": true,
+    "p2pUrl": "https://www.zoomex.com/en/promotion/p2p-advertisers/?sourceId=0002"
+  }
+}

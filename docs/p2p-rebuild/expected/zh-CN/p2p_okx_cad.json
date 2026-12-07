@@ -1,0 +1,287 @@
+{
+ "title": "OKX CAD P2P 汇总：OKX 与 MEXC USDT/CAD 商家广告对比 | StockPrice",
+ "description": "OKX CAD P2P 与 MEXC 对比：USDT/CAD 上 OKX 有 3 条广告，最低 1.4010 CAD，MEXC 有 8 条，最低 1.3990 CAD。并排对比价格、深度、限额与支付方式。",
+ "canonical": "{ORIGIN}/zh-CN/p2p/okx/cad",
+ "hreflang": {
+  "en": "{ORIGIN}/p2p/okx/cad",
+  "x-default": "{ORIGIN}/p2p/okx/cad",
+  "zh-CN": "{ORIGIN}/zh-CN/p2p/okx/cad"
+ },
+ "ogTitle": "OKX CAD P2P 汇总：OKX 与 MEXC USDT/CAD 商家广告对比 | StockPrice",
+ "ogDescription": "OKX CAD P2P 与 MEXC 对比：USDT/CAD 上 OKX 有 3 条广告，最低 1.4010 CAD，MEXC 有 8 条，最低 1.3990 CAD。并排对比价格、深度、限额与支付方式。",
+ "ogUrl": "{ORIGIN}/zh-CN/p2p/okx/cad",
+ "h1": [
+  "OKX CAD P2P 汇总：OKX 与 MEXC 对比"
+ ],
+ "h2": [
+  "用 CAD 买入 USDT",
+  "卖出 USDT 换 CAD",
+  "订单簿深度",
+  "OKX 与 MEXC CAD P2P 深度分析",
+  "CAD 支付方式",
+  "如何在 MEXC P2P 用 CAD 购买 USDT",
+  "OKX CAD P2P 常见问题",
+  "数据说明"
+ ],
+ "links": [
+  "/zh-CN",
+  "/zh-CN/p2p",
+  "/zh-CN/p2p/okx",
+  "/zh-CN/p2p/binance/cad",
+  "https://www.mexc.com/zh-CN/buy-crypto/p2p",
+  "/zh-CN/p2p/okx/eur",
+  "/zh-CN/p2p/mexc/cad",
+  "/zh-CN/p2p/binance/cad",
+  "/zh-CN/p2p/bitget/eur",
+  "/zh-CN/p2p/toobit/eur",
+  "/zh-CN/p2p/binance/eur"
+ ],
+ "text": "首页 P2P 汇总 OKX P2P 汇总 CAD OKX CAD P2P 汇总：OKX 与 MEXC 对比 OKX P2P 与 MEXC P2P 的 USDT/CAD（加拿大元）商家广告并排对比。快照时间 2026-12-01 11:40（UTC）。 本次快照读取的 3 条 OKX 广告中，有 1 条同时挂在 Binance P2P，广告方和价格相同，列表中已标注“Binance 同步广告”。两家交易所在 USDT/CAD 上展示的是同一批 P2P 广告，因此本页的 OKX 订单簿与 Binance 的大部分相同，并不是一个独立的市场。 Binance CAD P2P 用 CAD 买入 USDT 可直接下单买入的广告，价格从低到高。 OKX 1.4010 CAD · 2 广告方 价格 可成交数量 / 限额 支付方式 okx_cad_1 150 单 · 成单率 93.00% 1.4010 CAD 300 USDT 100 CAD – 400 CAD Interac e-Transfer okx_cad_2 Binance 同步广告 80 单 · 成单率 90.00% 1.4080 CAD 250 USDT 50.00 CAD – 1,000 CAD Wise MEXC 1.3990 CAD · 37 广告方 价格 可成交数量 / 限额 支付方式 MapleTrader 2,310 单 · 成单率 99.10% 1.3990 CAD 1,201 USDT 50.00 CAD – 3,000 CAD Interac e-Transfer, Wise NorthPay 845 单 · 成单率 97.50% 1.4020 CAD 3,000 USDT 100 CAD – 1,000 CAD Interac e-Transfer CADesk 1.4055 CAD 800 USDT 20.00 CAD – 5,000 CAD Interac e-Transfer, Bank Transfer, Wise +2 — 12 单 · 成单率 100.00% 1.4100 CAD 450 USDT 500 CAD – 600 CAD Bank Transfer CheapUSDT 未计入 3 单 · 成单率 50.00% 1.2500 CAD 15.00 USDT 10.00 CAD – 20.00 CAD Interac e-Transfer 卖出 USDT 换 CAD 可直接下单卖出的广告，价格从高到低。 OKX 1.3890 CAD · 1 广告方 价格 可成交数量 / 限额 支付方式 okx_cad_1 150 单 · 成单率 93.00% 1.3890 CAD 400 USDT 100 CAD – 500 CAD Interac e-Transfer MEXC 1.3950 CAD · 3 广告方 价格 可成交数量 / 限额 支付方式 MapleTrader 2,310 单 · 成单率 99.10% 1.3950 CAD 2,500 USDT 100 CAD – 4,000 CAD Interac e-Transfer LoonieBuyer 400 单 · 成单率 96.00% 1.3900 CAD 600 USDT 50.00 CAD – 800 CAD Wise, Interac e-Transfer TooGood 未计入 1.5300 CAD 30.00 USDT 10.00 CAD – 40.00 CAD PayPal 订单簿深度 指标 OKX MEXC 采集到的广告数 3 8 买入广告数 2 5 卖出广告数 1 3 参考价 1.4000 CAD 1.4000 CAD 未计入的广告（比参考价优惠 8% 以上） 0 2 同时挂在 Binance 的广告（占已读取广告） 1 / 3 自有广告 广告方数量 2 4 最低买入价 1.4010 CAD 1.3990 CAD 最高卖出价 1.3890 CAD 1.3950 CAD 买入 1,000 USDT 均价 — 1.3990 CAD 卖出 1,000 USDT 均价 — 1.3950 CAD 可成交 USDT 合计 950 8,551 买入方向可成交 USDT 550 5,451 卖出方向可成交 USDT 400 3,100 最优价 1% 以内的买入数量 550 5,451 最优价 1% 以内的卖出数量 400 3,100 买卖价差 0.86% 0.29% 单笔限额 50.00 CAD – 1,000 CAD 20.00 CAD – 5,000 CAD 支付方式数量 2 5 平均成单率 92.25% 98.21% OKX 与 MEXC CAD P2P 深度分析 本文比较 OKX 和 MEXC 的 USDT/CAD P2P 订单簿，数据截取于 2026-12-01 11:40（UTC）。OKX 有 3 条广告，来自 2 个广告方；MEXC 有 8 条广告，来自 4 个广告方。比较从价格、可成交数量、单笔限额和支付方式四个方面展开，这四点决定了一笔 P2P 交易能否按报价真正完成。比 CAD 参考价（1.4000 CAD，即各交易所全部广告报价的中位数）优惠 8% 以上的广告仍显示在上面的列表里，但不计入下面的数字：OKX 0 条，MEXC 2 条。这类广告通常数量极小、有附加限制或已失效，普通订单不能指望按这些价格成交。 共享广告：本次快照的 3 条 OKX 广告中，有 1 条同时挂在 Binance P2P，广告方和价格相同。展示同一批广告的交易所，用户面对的是同一批广告方，所以这里统计的 OKX 深度并不是在 Binance 之外额外多出来的流动性：在其中一家成交的订单，会减少另一家的可成交数量。这些广告仍计入 OKX 的数字，因为 OKX 的用户确实可以下单。OKX 与 Binance 的差别在广告之外：账户与身份认证要求、平台对自己用户设定的限额、可以绑定的支付方式，以及发生纠纷时的处理方式。如果你已经看过 Binance 与 MEXC 的 CAD 对比，OKX 的价格和数量对比结果会与之相近。 用 CAD 买入 USDT：MEXC 的最低价为 1.3990 CAD，OKX 为 1.4010 CAD。MEXC 便宜 0.14%。买入方向只有 MEXC 的广告数量足够成交 1,000 USDT（均价 1.3990 CAD）。最优价 1% 以内的数量，MEXC 为 5,451 USDT，OKX 为 550 USDT。 卖出 USDT 换 CAD：MEXC 的最高价为 1.3950 CAD，OKX 为 1.3890 CAD。MEXC 高 0.43%。卖出方向只有 MEXC 的广告数量足够成交 1,000 USDT（均价 1.3950 CAD）。最优价 1% 以内的数量，MEXC 为 3,100 USDT，OKX 为 400 USDT。最优买入价与最优卖出价之间的差距，也就是立即买入再卖出的成本，MEXC 为 0.29%，OKX 为 0.86%。 深度：统计到的广告中，MEXC 合计可成交 8,551 USDT（买入 5,451，卖出 3,100），OKX 合计 950 USDT（买入 550，卖出 400）。MEXC 的可见数量约为 OKX 的 9.0×。MEXC 可选的广告也更多（8 条对 3 条），更容易找到金额和支付方式都合适的一条。 限额与支付方式：MEXC 接受的最小单笔金额为 20.00 CAD，OKX 为 50.00 CAD；最大单笔金额分别为 5,000 CAD 和 1,000 CAD。MEXC 的广告方支持 5 种支付方式（最常见的是 Interac e-Transfer、Wise、Bank Transfer、PayPal），OKX 的广告方支持 2 种（最常见的是 Interac e-Transfer、Wise），其中 2 种两边都有。支付方式往往起决定作用：价格更好的广告，只有支持你能用的付款方式才有意义。广告上显示的平均成单率，MEXC 为 98.21%，OKX 为 92.25%。 结论：在本次快照能够衡量的各项指标中，MEXC 领先 6 项，OKX 领先 0 项，0 项持平。MEXC 领先的是买入价格、卖出价格、可见数量、广告数量、支付方式数量、最小单笔金额。综合来看，在截取数据的时刻，MEXC 的 USDT/CAD 市场是两者中更强的一个。 如何理解深度数据：最优价格只代表最划算的那一条广告；“最优价 1% 以内的数量”表示在价格明显变动之前能成交多少；“买入或卖出 1,000 USDT 时每 1 USDT 的均价”则是从最优广告依次往下成交时，这个规模的订单实际成交的平均单价。如果一个市场的最优价很好看，但后面的数量很少，它其实比最优价稍差、但有很多广告支撑的市场更薄。因此本页把价格和数量放在一起看，而不是只看最优价。 以上数字来自 OKX 和 MEXC 公开 P2P 页面在 2026-12-01 11:40（UTC）的一次快照。P2P 订单簿每分钟都在变化：广告方会上线、下线和调价，可用数量也会随成交减少。这里只统计了每个市场前几页的广告，所以合计数描述的是订单簿可见的头部，而不是平台上的全部广告。价格为广告方报价，未计入平台手续费；而且只有当你的金额落在广告限额内、并且能用广告支持的支付方式付款时，这个价格才真正可得。 CAD 支付方式 两边都支持 Interac e-Transfer Wise 仅 MEXC 支持 Bank Transfer PayPal Revolut 如何在 MEXC P2P 用 CAD 购买 USDT 注册 MEXC 账户 完成注册和身份认证，P2P 交易需要先通过认证。 选择一条 CAD 广告 进入 P2P，选择 USDT 和你的法币，再按支付方式和金额筛选。 向广告方付款 下单后，在限定时间内用所选方式付款。这期间 USDT 由平台托管。 收到 USDT 广告方确认收款后，USDT 会放行到你的账户。 前往 MEXC P2P OKX CAD P2P 常见问题 用 CAD 买 USDT，OKX 和 MEXC 哪个更便宜？ 在 2026-12-01 11:40（UTC），用 CAD 买入 USDT 的最低价，OKX P2P 为 1.4010 CAD，MEXC P2P 为 1.3990 CAD。P2P 价格由各个广告方设定，随时在变，交易时建议两边都看一下。 OKX 和 MEXC 各有多少条 CAD P2P 广告？ 快照统计到 OKX 有 3 条 USDT/CAD 广告（买入 2 条，卖出 1 条），MEXC 有 8 条（买入 5 条，卖出 3 条），可成交数量分别为 950 和 8,551 USDT。 OKX 和 MEXC 的 CAD P2P 支持哪些支付方式？ OKX 的广告方支持 2 种支付方式（最常见的是 Interac e-Transfer、Wise），MEXC 的广告方支持 5 种（最常见的是 Interac e-Transfer、Wise、Bank Transfer、PayPal），其中 2 种两边都有。 为什么 OKX 和 Binance 的 CAD P2P 广告是一样的？ 本次快照的 3 条 OKX 广告中，有 1 条同时挂在 Binance P2P，广告方和价格相同，说明两家交易所在这个市场展示的是同一批 P2P 广告。这类广告在任一家都可以下单；账户要求、限额和纠纷处理以你下单的那家交易所为准。 这个对比是怎么做的？ 两边的订单簿在大致相同的时间（2026-12-01 11:40，UTC）从各自交易所的公开 P2P 页面读取，交易资产均为 USDT。只统计前几页的广告。价格为广告方报价，未计入手续费。 P2P 交易安全吗？ 两个平台都会把出售的加密货币托管起来，直到卖方确认收款才放行。请只通过订单中显示的方式付款，未付款前不要点击“已付款”，并始终在平台内沟通。 OKX 的其他 P2P 市场 OKX EUR P2P 其他交易所的 CAD P2P MEXC CAD P2P Binance CAD P2P 更多 P2P 对比 Bitget EUR P2P Toobit EUR P2P Binance EUR P2P 数据说明 两边的订单簿均在 2026-12-01 11:40（UTC）前后从 OKX 和 MEXC 的公开 P2P 页面读取。两次快照之间页面不会更新。 两边的交易资产都是 USDT。买入广告按价格从低到高排列，卖出广告按价格从高到低排列。只包含每个市场前几页的广告。 每个市场都会有一些远好于市价的广告：数量极小、有附加限制或已失效。比参考价（该法币在各交易所全部广告报价的中位数）优惠 8% 以上的广告会显示在列表里并加以标注，但不计入深度数字。每条广告的数量最多按它的单笔上限计算。两边的订单簿都足够成交 1,000 USDT 时，价格按这个规模的成交均价比较，否则按最优广告比较。 价格、限额和支付方式均为广告方发布的内容，仅用于对比展示，不是本站发出的报价。 标注“Binance 同步广告”的广告，是在同一次快照中在 Binance P2P 上找到了相同广告方、相同价格的广告，或者 OKX 自己标明来自 Binance。这些广告计入 OKX 的数字，因为 OKX 的用户可以下单。 P2P 数据为某一时刻的快照，仅供参考，不构成投资建议。价格和可成交数量随时变化，交易前请在交易所核实。数字资产交易有风险。",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "{ORIGIN}/zh-CN/p2p/okx/cad",
+     "url": "{ORIGIN}/zh-CN/p2p/okx/cad",
+     "name": "OKX CAD P2P 汇总：OKX 与 MEXC 对比",
+     "description": "OKX CAD P2P 与 MEXC 对比：USDT/CAD 上 OKX 有 3 条广告，最低 1.4010 CAD，MEXC 有 8 条，最低 1.3990 CAD。并排对比价格、深度、限额与支付方式。",
+     "inLanguage": "zh-CN",
+     "isPartOf": {
+      "@id": "{ORIGIN}#website"
+     },
+     "breadcrumb": {
+      "@id": "{ORIGIN}/zh-CN/p2p/okx/cad#breadcrumb"
+     },
+     "dateModified": "2026-12-01T11:40:05Z"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "首页",
+       "item": "{ORIGIN}/zh-CN"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P2P 汇总",
+       "item": "{ORIGIN}/zh-CN/p2p"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "OKX P2P 汇总",
+       "item": "{ORIGIN}/zh-CN/p2p/okx"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "CAD",
+       "item": "{ORIGIN}/zh-CN/p2p/okx/cad"
+      }
+     ],
+     "@id": "{ORIGIN}/zh-CN/p2p/okx/cad#breadcrumb"
+    },
+    {
+     "@type": "ItemList",
+     "@id": "{ORIGIN}/zh-CN/p2p/okx/cad#rival-buy",
+     "name": "OKX USDT/CAD P2P",
+     "numberOfItems": 2,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "item": {
+        "@type": "Offer",
+        "name": "USDT @ 1.401 CAD",
+        "price": 1.401,
+        "priceCurrency": "CAD",
+        "seller": {
+         "@type": "Organization",
+         "name": "okx_cad_1"
+        },
+        "offeredBy": {
+         "@type": "Organization",
+         "name": "OKX"
+        }
+       }
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "item": {
+        "@type": "Offer",
+        "name": "USDT @ 1.408 CAD",
+        "price": 1.408,
+        "priceCurrency": "CAD",
+        "seller": {
+         "@type": "Organization",
+         "name": "okx_cad_2"
+        },
+        "offeredBy": {
+         "@type": "Organization",
+         "name": "OKX"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "@type": "ItemList",
+     "@id": "{ORIGIN}/zh-CN/p2p/okx/cad#mexc-buy",
+     "name": "MEXC USDT/CAD P2P",
+     "numberOfItems": 5,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "item": {
+        "@type": "Offer",
+        "name": "USDT @ 1.399 CAD",
+        "price": 1.399,
+        "priceCurrency": "CAD",
+        "seller": {
+         "@type": "Organization",
+         "name": "MapleTrader"
+        },
+        "offeredBy": {
+         "@type": "Organization",
+         "name": "MEXC"
+        }
+       }
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "item": {
+        "@type": "Offer",
+        "name": "USDT @ 1.402 CAD",
+        "price": 1.402,
+        "priceCurrency": "CAD",
+        "seller": {
+         "@type": "Organization",
+         "name": "NorthPay"
+        },
+        "offeredBy": {
+         "@type": "Organization",
+         "name": "MEXC"
+        }
+       }
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "item": {
+        "@type": "Offer",
+        "name": "USDT @ 1.4055 CAD",
+        "price": 1.4055,
+        "priceCurrency": "CAD",
+        "seller": {
+         "@type": "Organization",
+         "name": "CADesk"
+        },
+        "offeredBy": {
+         "@type": "Organization",
+         "name": "MEXC"
+        }
+       }
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "item": {
+        "@type": "Offer",
+        "name": "USDT @ 1.41 CAD",
+        "price": 1.41,
+        "priceCurrency": "CAD",
+        "seller": {
+         "@type": "Organization",
+         "name": "MEXC"
+        },
+        "offeredBy": {
+         "@type": "Organization",
+         "name": "MEXC"
+        }
+       }
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
+       "item": {
+        "@type": "Offer",
+        "name": "USDT @ 1.25 CAD",
+        "price": 1.25,
+        "priceCurrency": "CAD",
+        "seller": {
+         "@type": "Organization",
+         "name": "CheapUSDT"
+        },
+        "offeredBy": {
+         "@type": "Organization",
+         "name": "MEXC"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "用 CAD 买 USDT，OKX 和 MEXC 哪个更便宜？",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在 2026-12-01 11:40（UTC），用 CAD 买入 USDT 的最低价，OKX P2P 为 1.4010 CAD，MEXC P2P 为 1.3990 CAD。P2P 价格由各个广告方设定，随时在变，交易时建议两边都看一下。"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "OKX 和 MEXC 各有多少条 CAD P2P 广告？",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "快照统计到 OKX 有 3 条 USDT/CAD 广告（买入 2 条，卖出 1 条），MEXC 有 8 条（买入 5 条，卖出 3 条），可成交数量分别为 950 和 8,551 USDT。"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "OKX 和 MEXC 的 CAD P2P 支持哪些支付方式？",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OKX 的广告方支持 2 种支付方式（最常见的是 Interac e-Transfer、Wise），MEXC 的广告方支持 5 种（最常见的是 Interac e-Transfer、Wise、Bank Transfer、PayPal），其中 2 种两边都有。"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "为什么 OKX 和 Binance 的 CAD P2P 广告是一样的？",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "本次快照的 3 条 OKX 广告中，有 1 条同时挂在 Binance P2P，广告方和价格相同，说明两家交易所在这个市场展示的是同一批 P2P 广告。这类广告在任一家都可以下单；账户要求、限额和纠纷处理以你下单的那家交易所为准。"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "这个对比是怎么做的？",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "两边的订单簿在大致相同的时间（2026-12-01 11:40，UTC）从各自交易所的公开 P2P 页面读取，交易资产均为 USDT。只统计前几页的广告。价格为广告方报价，未计入手续费。"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "P2P 交易安全吗？",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "两个平台都会把出售的加密货币托管起来，直到卖方确认收款才放行。请只通过订单中显示的方式付款，未付款前不要点击“已付款”，并始终在平台内沟通。"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

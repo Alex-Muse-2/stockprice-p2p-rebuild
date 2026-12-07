@@ -1,0 +1,79 @@
+{
+ "exchange": "toobit",
+ "fiat": "EUR",
+ "asset": "USDT",
+ "supported": true,
+ "capturedAt": "2026-12-01T11:45:00Z",
+ "sourceUrl": "https://www.toobit.com/en-US/p2p",
+ "buyTotal": 3,
+ "sellTotal": 2,
+ "buy": [
+  {
+   "merchant": "BG_Alpha",
+   "price": 0.863,
+   "available": 900,
+   "min": 20,
+   "max": 2000,
+   "payments": [
+    "SEPA"
+   ],
+   "orders": 3000,
+   "completionRate": 0.985,
+   "shared": "bitget"
+  },
+  {
+   "merchant": "BG_Beta",
+   "price": 0.8645,
+   "available": 1100,
+   "min": 20,
+   "max": 1500,
+   "payments": [
+    "Revolut",
+    "SEPA"
+   ],
+   "orders": 1200,
+   "completionRate": 0.97,
+   "shared": "bitget"
+  },
+  {
+   "merchant": "TB_Own",
+   "price": 0.87,
+   "available": 400,
+   "min": 30,
+   "max": 300,
+   "payments": [
+    "Wise"
+   ],
+   "orders": 5,
+   "completionRate": 0.75
+  }
+ ],
+ "sell": [
+  {
+   "merchant": "BG_Alpha",
+   "price": 0.858,
+   "available": 1000,
+   "min": 20,
+   "max": 2000,
+   "payments": [
+    "SEPA"
+   ],
+   "orders": 3000,
+   "completionRate": 0.985,
+   "shared": "bitget"
+  },
+  {
+   "merchant": "HX_Echo",
+   "price": 0.855,
+   "available": 350,
+   "min": 40,
+   "max": 250,
+   "payments": [
+    "SEPA"
+   ],
+   "orders": 9,
+   "completionRate": 0.7,
+   "shared": "htx"
+  }
+ ]
+}
