@@ -251,6 +251,43 @@ tr:hover .sticky-col { background: var(--surface-2); }
   }
 }
 .search { height: 38px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 0 16px; font: inherit; font-size: 14px; width: 100%; max-width: 280px; }
+/* P2P compilation pages */
+.p2p-cols { display: grid; gap: 16px; }
+@media (min-width: 960px) { .p2p-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } .p2p-cols.p2p-solo { grid-template-columns: minmax(0, 1fr); } }
+.p2p-book { border: 1px solid var(--border); border-radius: 14px; overflow: hidden; min-width: 0; }
+.p2p-book.p2p-home { border-color: var(--brand); }
+.p2p-book-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 12px 14px; background: var(--surface-2); font-size: 13px; }
+.p2p-book-head h3 { font-size: 15px; }
+.p2p-home .p2p-book-head { background: var(--brand-soft); }
+.p2p-table td { vertical-align: top; white-space: normal; }
+.p2p-table td.num { white-space: nowrap; }
+.p2p-table .note { display: block; margin-top: 2px; white-space: nowrap; }
+.p2p-table th, .p2p-table td { padding: 9px 8px; }
+.p2p-table th:first-child, .p2p-table td:first-child { padding-inline-start: 14px; }
+.p2p-table td:first-child .note { white-space: normal; }
+.p2p-table td:first-child { min-width: 150px; }
+@media (max-width: 640px) { .p2p-table td:first-child { min-width: 132px; } }
+.p2p-table .strong, .strong { font-weight: 700; }
+.p2p-merchant { font-weight: 600; word-break: break-word; }
+.p2p-out td { color: var(--text-3); }
+.p2p-out .strong { font-weight: 500; text-decoration: line-through; }
+.p2p-shared { background: var(--accent-soft, var(--surface-2)); color: var(--text-2); }
+.p2p-notice { padding: 10px 14px; border-radius: 10px; background: var(--surface-2); color: var(--text-2); font-size: 14px; line-height: 1.55; }
+.p2p-notice a { font-weight: 600; white-space: nowrap; }
+.p2p-tag { display: inline-block; margin-inline-start: 6px; padding: 1px 6px; border-radius: 4px; background: var(--surface-2); color: var(--text-3); font-size: 11px; font-weight: 500; text-decoration: none; }
+.p2p-pay { font-size: 12.5px; color: var(--text-2); min-width: 96px; }
+.p2p-empty { padding: 28px 14px; text-align: center; }
+.p2p-more { padding: 10px 14px; border-top: 1px solid var(--border); }
+.p2p-prose { color: var(--text-2); font-size: 15px; line-height: 1.75; }
+.p2p-prose p + p { margin-top: 12px; }
+.p2p-groups { display: grid; gap: 18px; margin-top: 10px; }
+.p2p-sub { font-size: 14px; font-weight: 600; margin-bottom: 8px; color: var(--text-2); }
+.p2p-chips span { display: inline-block; padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; font-size: 13px; color: var(--text-2); }
+.p2p-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.p2p-tile { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; color: var(--text); text-decoration: none; }
+.p2p-tile:hover { border-color: var(--brand); color: var(--brand); }
+.p2p-fiat { display: grid; gap: 2px; color: var(--text); }
+.p2p-fiat:hover strong { color: var(--brand); }
 /* Futures arbitrage pages */
 .arb-switch { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .seg { display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 3px; }

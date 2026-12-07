@@ -4,11 +4,17 @@ import { Logo } from '@/components/ui';
 import { localePath, type Locale } from '@/lib/i18n/config';
 import { getDict } from '@/lib/i18n';
 import { mexcLinks } from '@/lib/links';
+import { getP2pStoreSafe } from '@/lib/p2p/data';
+import { P2P_ROOT } from '@/lib/p2p/paths';
 
-export function Header({ lang }: { lang: Locale }) {
-  const t = getDict(lang).nav;
+export async function Header({ lang }: { lang: Locale }) {
+  const d = getDict(lang);
+  const t = d.nav;
+  const store = await getP2pStoreSafe();
   const links = [
     { href: localePath(lang, '/'), label: t.home },
+    // The P2P entry only appears once a snapshot exists.
+    ...(store ? [{ href: localePath(lang, P2P_ROOT), label: d.p2p.nav }] : []),
   ];
   return (
     <header className="site-header">

@@ -11,6 +11,18 @@ import { DEFAULT_LOCALE, LOCALES } from '@/lib/i18n/config';
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
+  // P2P slugs are lowercase: /p2p/OKX/CAD -> /p2p/okx/cad (the language prefix keeps its case).
+  const p2p = pathname.match(/^((?:\/[A-Za-z-]+)?\/p2p\/)(.+)$/);
+  if (p2p) {
+    const rest = p2p[2];
+    const lower = rest.toLowerCase();
+    if (lower !== rest) {
+      const url = request.nextUrl.clone();
+      url.pathname = p2p[1] + lower;
+      return NextResponse.redirect(url, 308);
+    }
+  }
+
   if (pathname === `/${DEFAULT_LOCALE}` || pathname.startsWith(`/${DEFAULT_LOCALE}/`)) {
     const url = request.nextUrl.clone();
     url.pathname = pathname.slice(DEFAULT_LOCALE.length + 1) || '/';
