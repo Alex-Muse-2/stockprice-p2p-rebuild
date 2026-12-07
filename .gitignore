@@ -6,3 +6,6 @@ next-env.d.ts
 .env*.local
 .DS_Store
 npm-debug.log*
+
+# 抓取脚本的输出，由 scripts/p2p-publish.mjs 发布到数据分支，不提交到这里。
+/data/p2p/
