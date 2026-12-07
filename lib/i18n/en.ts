@@ -1,3 +1,5 @@
+import p2pEn from '@/lib/i18n/p2p.en';
+
 const en = {
   meta: {
     homeTitle: (site: string) => `P2P Market Data | ${site}`,
@@ -16,6 +18,7 @@ const en = {
     risk: 'Risk warning: trading crypto assets involves significant risk. Prices shown are snapshots and may differ from the live market. Not investment advice.',
     rights: (y: number, site: string) => `© ${y} ${site}`,
   },
+  p2p: p2pEn,
   notFound: { title: 'Page not found', text: 'We couldn’t find that page.', back: 'Back to the home page' },
 };
 

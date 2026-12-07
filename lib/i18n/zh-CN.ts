@@ -1,4 +1,5 @@
 import type { Dict } from './en';
+import p2pZh from '@/lib/i18n/p2p.zh';
 
 const zh: Dict = {
   meta: {
@@ -18,6 +19,7 @@ const zh: Dict = {
     risk: '风险提示：交易加密资产具有重大风险。页面所示价格为快照，可能与实时行情不同。不构成投资建议。',
     rights: (y, site) => `© ${y} ${site}`,
   },
+  p2p: p2pZh,
   notFound: { title: '未找到该页面', text: '找不到这个页面。', back: '返回首页' },
 };
 
